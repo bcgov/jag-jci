@@ -10,7 +10,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>3.5.0</version>
+        <version>3.5.14</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <properties>
@@ -18,6 +18,10 @@
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
         <snakeyaml.version>2.0</snakeyaml.version>
+        <tomcat.version>10.1.59</tomcat.version>
+        <spring-framework.version>6.2.19</spring-framework.version>
+        <jackson-bom.version>2.21.7</jackson-bom.version>
+        <micrometer.version>1.15.12</micrometer.version>
     </properties>
     <repositories>
         <repository>
@@ -26,6 +30,16 @@
             <url>https://smartbearsoftware.com/repository/maven2</url>
         </repository>
     </repositories>
+
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>commons-beanutils</groupId>
+                <artifactId>commons-beanutils</artifactId>
+                <version>1.11.0</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
 
     <dependencies>
         <dependency>
@@ -135,7 +149,7 @@
         <dependency>
             <groupId>com.google.guava</groupId>
             <artifactId>guava</artifactId>
-            <version>32.1.2-jre</version>
+            <version>33.7.2-jre</version>
         </dependency>
         <dependency>
             <groupId>org.json</groupId>
