@@ -49,7 +49,7 @@ public class FileController {
             throws JsonProcessingException {
 
         UriComponentsBuilder builder =
-                UriComponentsBuilder.fromHttpUrl(host + "criminal/" + "file/secure")
+                UriComponentsBuilder.fromUriString(host + "criminal/" + "file/secure")
                         .queryParam(
                                 "agencyIdentifierCd",
                                 getCriminalFileContent.getAgencyIdentifierCd())
@@ -103,7 +103,7 @@ public class FileController {
             throws JsonProcessingException {
 
         UriComponentsBuilder builder =
-                UriComponentsBuilder.fromHttpUrl(host + "civil/" + "file/secure")
+                UriComponentsBuilder.fromUriString(host + "civil/" + "file/secure")
                         .queryParam("courtLocaCd", getCivilFileContent.getCourtLocaCd())
                         .queryParam("courtRoomCd", getCivilFileContent.getCourtRoomCd())
                         .queryParam(

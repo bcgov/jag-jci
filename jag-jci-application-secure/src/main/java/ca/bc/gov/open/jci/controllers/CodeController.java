@@ -60,7 +60,7 @@ public class CodeController {
                         : "/secure";
 
         UriComponentsBuilder builder =
-                UriComponentsBuilder.fromHttpUrl(host + "codevalues" + secureExtension)
+                UriComponentsBuilder.fromUriString(host + "codevalues" + secureExtension)
                         .queryParam("requestAgencyId", getCodeValues.getRequestAgencyIdentifierId())
                         .queryParam("requestPartId", getCodeValues.getRequestPartId())
                         .queryParam(
