@@ -65,7 +65,7 @@ public class ReportController {
                         : new RopSecureRequest();
 
         UriComponentsBuilder builder =
-                UriComponentsBuilder.fromHttpUrl(ordsHost + "ropreport/secure")
+                UriComponentsBuilder.fromUriString(ordsHost + "ropreport/secure")
                         .queryParam("requestAgencyId", inner.getRequestAgencyIdentifierId())
                         .queryParam("requestPartId", inner.getRequestPartId())
                         .queryParam("requestDtm", InstantSerializer.convert(inner.getRequestDtm()))

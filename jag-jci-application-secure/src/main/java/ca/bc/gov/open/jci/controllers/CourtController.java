@@ -44,7 +44,7 @@ public class CourtController {
             throws JsonProcessingException {
 
         UriComponentsBuilder builder =
-                UriComponentsBuilder.fromHttpUrl(host + "/common/courtlist/secure")
+                UriComponentsBuilder.fromUriString(host + "/common/courtlist/secure")
                         .queryParam(
                                 "requestAgencyIdentifierId",
                                 getCrtList.getRequestAgencyIdentifierId())

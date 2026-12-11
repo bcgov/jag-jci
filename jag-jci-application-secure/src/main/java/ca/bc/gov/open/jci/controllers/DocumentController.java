@@ -60,7 +60,7 @@ public class DocumentController {
 
         // request getDocument to get url
         UriComponentsBuilder builder =
-                UriComponentsBuilder.fromHttpUrl(host + "common/document/secure")
+                UriComponentsBuilder.fromUriString(host + "common/document/secure")
                         .queryParam(
                                 "requestAgencyIdentifierId", inner.getRequestAgencyIdentifierId())
                         .queryParam("requestPartId", inner.getRequestPartId())

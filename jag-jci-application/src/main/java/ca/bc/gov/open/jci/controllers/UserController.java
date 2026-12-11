@@ -48,7 +48,7 @@ public class UserController {
     public GetParticipantInfoResponse getParticipantInfo(
             @RequestPayload GetParticipantInfo getParticipantInfo) throws JsonProcessingException {
         UriComponentsBuilder builder =
-                UriComponentsBuilder.fromHttpUrl(host + "user/mapping/participant-info")
+                UriComponentsBuilder.fromUriString(host + "user/mapping/participant-info")
                         .queryParam("guid", getParticipantInfo.getGuid());
 
         try {
@@ -85,7 +85,7 @@ public class UserController {
                                     getParticipantInfo)
                     throws JsonProcessingException {
         UriComponentsBuilder builder =
-                UriComponentsBuilder.fromHttpUrl(host + "participant-info")
+                UriComponentsBuilder.fromUriString(host + "participant-info")
                         .queryParam("guid", getParticipantInfo.getGUID());
 
         try {
@@ -124,7 +124,7 @@ public class UserController {
             @RequestPayload MapGuidToParticipant mapGuidToParticipant)
             throws JsonProcessingException {
         UriComponentsBuilder builder =
-                UriComponentsBuilder.fromHttpUrl(host + "user/mapping/partid-to-guid")
+                UriComponentsBuilder.fromUriString(host + "user/mapping/partid-to-guid")
                         .queryParam("guid", mapGuidToParticipant.getGuid())
                         .queryParam("partId", mapGuidToParticipant.getPartId())
                         .queryParam("idirId", mapGuidToParticipant.getIdirId());
@@ -164,7 +164,7 @@ public class UserController {
                         : new GetUserLoginRequestType();
 
         UriComponentsBuilder builder =
-                UriComponentsBuilder.fromHttpUrl(host + "user/login")
+                UriComponentsBuilder.fromUriString(host + "user/login")
                         .queryParam("temporaryAccessGuid", inner.getTemporaryAccessGuid())
                         .queryParam("domainUserGuid", inner.getDomainUserGuid())
                         .queryParam("domainUserId", inner.getDomainUserId());
